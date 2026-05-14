@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Távközlési Alapok Kvíz</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+
+.question{
+    background:#334155;
+    padding:18px;
+    margin-bottom:25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.result{
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.correct{
+    color:#22c55e;
+}
+
+.wrong{
+    color:#ef4444;
+}
+
+.feedback{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Távközlési Alapok Kvíz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. Melyik vezetékes kommunikációs technológia?</h3>
+
+<label><input type="radio" name="q1" value="a">
+Ethernet</label><br>
+
+<label><input type="radio" name="q1" value="b">
+Bluetooth</label><br>
+
+<label><input type="radio" name="q1" value="c">
+5G</label>
+</div>
+
+<div class="question">
+<h3>2. Melyik vezeték nélküli kommunikációs technológia?</h3>
+
+<label><input type="radio" name="q2" value="a">
+WiFi</label><br>
+
+<label><input type="radio" name="q2" value="b">
+Optikai hálózat</label><br>
+
+<label><input type="radio" name="q2" value="c">
+Telefonkábel</label>
+</div>
+
+<div class="question">
+<h3>3. Mi jellemzi az analóg jelet?</h3>
+
+<label><input type="radio" name="q3" value="a">
+Folyamatos változású jel</label><br>
+
+<label><input type="radio" name="q3" value="b">
+Kizárólag 0 és 1 értékekből áll</label><br>
+
+<label><input type="radio" name="q3" value="c">
+Csak optikai hálózaton használható</label>
+</div>
+
+<div class="question">
+<h3>4. Mi jellemzi a digitális jelet?</h3>
+
+<label><input type="radio" name="q4" value="a">
+Meghatározott állapotokból áll</label><br>
+
+<label><input type="radio" name="q4" value="b">
+Mindig rádióhullámokat használ</label><br>
+
+<label><input type="radio" name="q4" value="c">
+Nem használható adatátvitelre</label>
+</div>
+
+<div class="question">
+<h3>5. Mit jelent a VoIP?</h3>
+
+<label><input type="radio" name="q5" value="a">
+Voice over IP</label><br>
+
+<label><input type="radio" name="q5" value="b">
+Virtual Optical Internet Protocol</label><br>
+
+<label><input type="radio" name="q5" value="c">
+Voice over Internal Port</label>
+</div>
+
+<div class="question">
+<h3>6. Mire használható a VoIP?</h3>
+
+<label><input type="radio" name="q6" value="a">
+Hangátvitel IP-hálózaton</label><br>
+
+<label><input type="radio" name="q6" value="b">
+Háttértárak tükrözése</label><br>
+
+<label><input type="radio" name="q6" value="c">
+VLAN-ok létrehozása</label>
+</div>
+
+<div class="question">
+<h3>7. Mi a VoIP egyik előnye?</h3>
+
+<label><input type="radio" name="q7" value="a">
+Olcsóbb kommunikáció</label><br>
+
+<label><input type="radio" name="q7" value="b">
+Nem igényel hálózatot</label><br>
+
+<label><input type="radio" name="q7" value="c">
+Áramszünetben is működik internet nélkül</label>
+</div>
+
+<div class="question">
+<h3>8. Mi a VoIP egyik hátránya?</h3>
+
+<label><input type="radio" name="q8" value="a">
+Érzékeny a késleltetésre</label><br>
+
+<label><input type="radio" name="q8" value="b">
+Nem támogat videóhívást</label><br>
+
+<label><input type="radio" name="q8" value="c">
+Nem működik helyi hálózaton</label>
+</div>
+
+<div class="question">
+<h3>9. Mit jelent a SIP?</h3>
+
+<label><input type="radio" name="q9" value="a">
+Session Initiation Protocol</label><br>
+
+<label><input type="radio" name="q9" value="b">
+Secure Internet Port</label><br>
+
+<label><input type="radio" name="q9" value="c">
+System Internal Packet</label>
+</div>
+
+<div class="question">
+<h3>10. Mire használják a SIP-et?</h3>
+
+<label><input type="radio" name="q10" value="a">
+VoIP kapcsolatok kezelésére</label><br>
+
+<label><input type="radio" name="q10" value="b">
+Fájlszerverek mentésére</label><br>
+
+<label><input type="radio" name="q10" value="c">
+RAID konfiguráció létrehozására</label>
+</div>
+
+<div class="question">
+<h3>11. Mit jelent a PBX?</h3>
+
+<label><input type="radio" name="q11" value="a">
+Private Branch Exchange</label><br>
+
+<label><input type="radio" name="q11" value="b">
+Public Broadband Extension</label><br>
+
+<label><input type="radio" name="q11" value="c">
+Packet Bridge Exchange</label>
+</div>
+
+<div class="question">
+<h3>12. Mi az IP-PBX egyik funkciója?</h3>
+
+<label><input type="radio" name="q12" value="a">
+Hívásirányítás</label><br>
+
+<label><input type="radio" name="q12" value="b">
+DHCP címkiosztás</label><br>
+
+<label><input type="radio" name="q12" value="c">
+CPU túlhajtás</label>
+</div>
+
+<div class="question">
+<h3>13. Melyik generáció vezette be a mobilinternetet?</h3>
+
+<label><input type="radio" name="q13" value="a">
+3G</label><br>
+
+<label><input type="radio" name="q13" value="b">
+1G</label><br>
+
+<label><input type="radio" name="q13" value="c">
+2G</label>
+</div>
+
+<div class="question">
+<h3>14. Mi jellemző a 4G hálózatokra?</h3>
+
+<label><input type="radio" name="q14" value="a">
+Nagy sebességű adatátvitel</label><br>
+
+<label><input type="radio" name="q14" value="b">
+Kizárólag analóg hangátvitel</label><br>
+
+<label><input type="radio" name="q14" value="c">
+Csak SMS küldésre alkalmas</label>
+</div>
+
+<div class="question">
+<h3>15. Mi az 5G egyik fontos jellemzője?</h3>
+
+<label><input type="radio" name="q15" value="a">
+Alacsony késleltetés</label><br>
+
+<label><input type="radio" name="q15" value="b">
+Kisebb sávszélesség</label><br>
+
+<label><input type="radio" name="q15" value="c">
+Csak hanghívások támogatása</label>
+</div>
+
+<div class="question">
+<h3>16. Hol használható az 5G?</h3>
+
+<label><input type="radio" name="q16" value="a">
+Önvezető autóknál és IoT rendszereknél</label><br>
+
+<label><input type="radio" name="q16" value="b">
+Kizárólag vezetékes hálózatokban</label><br>
+
+<label><input type="radio" name="q16" value="c">
+Csak rádióállomásokon</label>
+</div>
+
+<div class="question">
+<h3>17. Mit jelent a frekvencia?</h3>
+
+<label><input type="radio" name="q17" value="a">
+A jel rezgésszáma</label><br>
+
+<label><input type="radio" name="q17" value="b">
+Az adatcsomag mérete</label><br>
+
+<label><input type="radio" name="q17" value="c">
+A hálózati kábel hossza</label>
+</div>
+
+<div class="question">
+<h3>18. Mit jelent a késleltetés (latency)?</h3>
+
+<label><input type="radio" name="q18" value="a">
+Az adat továbbításához szükséges idő</label><br>
+
+<label><input type="radio" name="q18" value="b">
+A hálózat maximális sávszélessége</label><br>
+
+<label><input type="radio" name="q18" value="c">
+A WiFi titkosítás típusa</label>
+</div>
+
+<div class="question">
+<h3>19. Mi az Access Point feladata?</h3>
+
+<label><input type="radio" name="q19" value="a">
+WiFi kapcsolat biztosítása</label><br>
+
+<label><input type="radio" name="q19" value="b">
+Telefonhívások rögzítése</label><br>
+
+<label><input type="radio" name="q19" value="c">
+Mobilhálózat titkosítása</label>
+</div>
+
+<div class="question">
+<h3>20. Melyik technológia kapcsolódik a biztonságos kommunikációhoz?</h3>
+
+<label><input type="radio" name="q20" value="a">
+TLS</label><br>
+
+<label><input type="radio" name="q20" value="b">
+Hub</label><br>
+
+<label><input type="radio" name="q20" value="c">
+RAID 0</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Kvíz kiértékelése</button>
+
+<div class="result" id="result"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+const answers = {
+
+q1:{correct:"a",text:"Ethernet"},
+q2:{correct:"a",text:"WiFi"},
+q3:{correct:"a",text:"Folyamatos változású jel"},
+q4:{correct:"a",text:"Meghatározott állapotokból áll"},
+q5:{correct:"a",text:"Voice over IP"},
+q6:{correct:"a",text:"Hangátvitel IP-hálózaton"},
+q7:{correct:"a",text:"Olcsóbb kommunikáció"},
+q8:{correct:"a",text:"Érzékeny a késleltetésre"},
+q9:{correct:"a",text:"Session Initiation Protocol"},
+q10:{correct:"a",text:"VoIP kapcsolatok kezelésére"},
+q11:{correct:"a",text:"Private Branch Exchange"},
+q12:{correct:"a",text:"Hívásirányítás"},
+q13:{correct:"a",text:"3G"},
+q14:{correct:"a",text:"Nagy sebességű adatátvitel"},
+q15:{correct:"a",text:"Alacsony késleltetés"},
+q16:{correct:"a",text:"Önvezető autóknál és IoT rendszereknél"},
+q17:{correct:"a",text:"A jel rezgésszáma"},
+q18:{correct:"a",text:"Az adat továbbításához szükséges idő"},
+q19:{correct:"a",text:"WiFi kapcsolat biztosítása"},
+q20:{correct:"a",text:"TLS"}
+
+};
+
+let score = 0;
+
+document.querySelectorAll(".feedback").forEach(el => el.remove());
+
+document.querySelectorAll(".question").forEach(q => {
+q.style.border = "none";
+});
+
+for(let q in answers){
+
+let selected = document.querySelector(`input[name="${q}"]:checked`);
+let firstInput = document.querySelector(`input[name="${q}"]`);
+
+if(!firstInput) continue;
+
+let questionDiv = firstInput.closest(".question");
+
+if(selected && selected.value === answers[q].correct){
+
+score++;
+
+questionDiv.style.border = "3px solid #22c55e";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#22c55e";
+feedback.innerHTML = "✔ Helyes válasz!";
+questionDiv.appendChild(feedback);
+
+}else{
+
+questionDiv.style.border = "3px solid #ef4444";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#ef4444";
+feedback.innerHTML = `✖ Helyes válasz: <b>${answers[q].text}</b>`;
+questionDiv.appendChild(feedback);
+
+}
+
+}
+
+const result = document.getElementById("result");
+
+result.innerHTML = `Eredmény: ${score} / 20`;
+
+if(score >= 17){
+
+result.className = "result correct";
+result.innerHTML += "<br>Kiváló! A latency alacsonyabb, mint egy profi gamer vérnyomása ranked meccs előtt.";
+
+}else if(score >= 10){
+
+result.className = "result";
+result.innerHTML += "<br>Nem rossz. A VoIP hívás még nem kezdett robotikus hörgésbe.";
+
+}else{
+
+result.className = "result wrong";
+result.innerHTML += "<br>A SIP kapcsolat megszakadt, a WiFi villog, és valaki újraindította a routert megoldásként.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
